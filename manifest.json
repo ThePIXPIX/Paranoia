@@ -1,0 +1,9 @@
+{
+  "name": "Paranoia",
+  "version_number": "0.8.8",
+  "website_url": "https://discord.gg/DvErue4TDM",
+  "description": "What if Valheim lied to you? Sleep or become paranoid. Layered with haunts, cursed relics, nausea, infection, hallucinations and more.",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2202"
+  ]
+}
